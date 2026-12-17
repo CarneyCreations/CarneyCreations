@@ -1,25 +1,50 @@
-# Hey, I'm Joshua!
+# Hi, I'm Joshua Carney 👋
 
-## < Bio >
-My main passions in life have all been based around design and technology. Graphic Design, photography, gaming, cryptocurrencies and blockchains. Last year, whilst re-evaluating my future, I discovered that programming encapsulated all of these passions and as a developer, I could create something to benefit each of these fields.
+**Junior Software Engineer** | Python • SQL • Django • HTML • CSS  
+📍 Banbury, Oxfordshire, UK
 
-From there, I began learning Python and completed a Software Engineering bootcamp where I also learnt HTML and CSS for responsive design. I also gained experience using the Bootstrap and Django frameworks which I found really interesting. I felt that Bootstrap was a great way of learning the capabilities of HTML and CSS. My overall grade was in the top 5 out of 289 students which is an achievement I am proud of. Since completing the course I am analysing which language to study next so I can broaden my horizons, improve employability and continue my journey en-route to becoming a Junior Software Developer.
+Over the past 3.5 years, I have refactored legacy codebases, built automated test suites, and delivered GDPR-compliant software integrations for NHS and commercial clients. Having graduated in the **top 2%** of an intensive 600+ hour Software Engineering Bootcamp, I am now focused on building clean, reliable back-end systems and expanding my full-stack development toolkit. 
 
-The tech industry is where I want to be and I believe that by being a developer, I can build a career that utilises my strengths and enables me to reach my full potential within the sector and progress.
+[![Portfolio Website](https://shields.io)](https://github.io)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/joshuapjcarney/)
+[![Email](https://shields.io)](mailto:Joshcarney@hotmail.co.uk)
 
-## < Current Project >
-Currently I am working on a [Capital Gains Tax calculator](https://github.com/CarneyCreations/capital_gains_calculator/blob/main/capital_gains_calculator.py) which complies with the HMRC guidelines. This is my first program with real-world application so I am very excited by this. The reward for me is that if I complete the program to a working standard within a week I can save myself £219 by not having to use a pre-existing calculator.
+---
 
-## < Employers >
-I am looking to switch careers into development so if you are an employer who is hiring, please contact me on [LinkedIn](https://www.linkedin.com/in/joshuapjcarney/) and I would be happy to talk. I may not have years of experience yet but I make up for it in my dedication, work ethic and willingness to learn.
+### 🛠️ Tech Stack
 
-## < Contact Details >
-For anyone who just wants to collaborate or chat, feel free to contact me [here](https://www.linkedin.com/in/joshuapjcarney/). 
-I am always happy to meet new people.
+* **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white), ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white), ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white), ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white), Prism
+* **Frameworks & Libraries:** ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white), ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white), ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+* **Databases:** ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white), ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white), Microsoft Access
+* **Tools & Testing:** ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white), ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white), ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white), ![Adobe Creative Suite](https://img.shields.io/badge/Adobe%20Creative%20Suite-DA1F26?style=flat-square&logo=adobe&logoColor=white), Automated & Regression Testing
 
-<img src="https://user-images.githubusercontent.com/118828403/214040367-aae5924a-70c9-4b59-9793-7e1da2f16d00.svg" alt="Python logo" width="90"/><img src="https://camo.githubusercontent.com/537f66454b766b0d56da91225206ebf6d28ecff24d84668d52cf9430e02460fd/68747470733a2f2f63646e2e776f726c64766563746f726c6f676f2e636f6d2f6c6f676f732f646a616e676f2e737667" alt="Django logo" width="60"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML logo" width="100"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS logo" width="100"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap logo" width="83"/>
-<img src="https://camo.githubusercontent.com/fbfcb9e3dc648adc93bef37c718db16c52f617ad055a26de6dc3c21865c3321d/68747470733a2f2f7777772e766563746f726c6f676f2e7a6f6e652f6c6f676f732f6769742d73636d2f6769742d73636d2d69636f6e2e737667" alt="GIT logo" width="75"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL logo" width="100"/>
+---
+
+### 🚀 Featured Projects
+
+#### 1. Cryptocurrency Tax Calculator
+* **What it does:** Analyses transaction histories from crypto trading accounts and generates profit/loss and Capital Gains Tax reports formatted to HMRC guidelines.
+* **Tech & Roadmap:** Built in Python for CSV data extraction and formatting, with live exchange API integration currently in development.
+
+#### 2. Warehouse Management System
+* **What it does:** Tracks and restocks inventory levels for a footwear distribution centre, generating real-time stock reports and updating database records as orders are placed.
+* **Tech:** Python, Object-Oriented Programming (OOP), Relational Databases.
+
+#### 3. Business Operations Portal
+* **What it does:** A role-based task management system featuring user authentication, comprehensive input validation, and exception handling. Staff can manage and sign off tasks while administrators track team productivity by status.
+* **Tech:** Python, Functional Programming.
+
+---
+
+### 💼 Experience Highlights
+
+* **Conversion and Integration Specialist** — *Restore Information Management*  
+  Refactored legacy customisations to modern standards, delivered 12 end-to-end software conversion projects under strict NHS GDPR/SLA requirements, and wrote automated regression test cases to ensure zero-downtime rollouts.
+* **Technical Support Specialist (I & II)** — *Restore Information Management*  
+  Resolved 1,000+ technical tickets through log analysis, root-cause fault investigations, and full-stack configuration updates.
+
+---
+
+### 📫 Get in Touch
+
+I am currently open to **Junior Software Engineer** opportunities. Feel free to explore my pinned repositories below, visit my [portfolio site](https://github.io), or reach out via [LinkedIn](https://www.linkedin.com/in/joshuapjcarney/).

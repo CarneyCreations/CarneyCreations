@@ -1,6 +1,6 @@
 # Hi, I'm Joshua Carney 👋
 
-**Junior Software Engineer** | Python • SQL • Git • Automated Testing  
+**Junior Software Engineer** | Back-End & Systems Integration 
 📍 Banbury, Oxfordshire, UK
 
 Over the past 3.5 years, I have refactored legacy codebases, built automated test suites, and delivered GDPR-compliant software integrations for NHS and commercial clients. Having graduated in the **top 2%** of an intensive 600+ hour Software Engineering Bootcamp, I am now focused on building clean, reliable back-end systems and expanding my full-stack development toolkit. 
